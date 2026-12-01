@@ -1,10 +1,10 @@
 # CareerDock — Early-Career Opportunity & Mentorship Hub
 
 **Web Development 3 — Capstone Project**  
-**Student:** Yash Kaushik  
-**Roll Number:** 2501010246  
+**Student:** Ayush 
+**Roll Number:** 2501010242
 **Program:** B.Tech (Computer Science and Engineering)  
-**Section:** B
+**Section:** C
 
 CareerDock is a full-stack platform where students discover internships, entry-level roles and mentorship opportunities; recruiters publish openings and manage applicants; and both sides communicate through private, application-based real-time chat.
 
